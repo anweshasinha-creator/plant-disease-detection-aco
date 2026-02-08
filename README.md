@@ -1,0 +1,1 @@
+This project implements a deep learning-based image classification model to detect plant diseases from leaf images. The model is trained on labeled leaf datasets and can classify whether a plant is healthy or affected by a specific disease. This system can help in early detection and improve agricultural productivity.
